@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: monospace;
+            font-size: 20px;
+            
+        }
+        body{
+            background-color: ghostwhite;
+        }
+        header{
+            background-color: #1296F3;
+            text-align: center;
+            height: 100vh;
+            margin: 0;
+            padding: 380px;
+            color: white;
+            border-radius: 10px;
+        }
+        h1{
+            font-size: 50px;
+            color: #1296F3;
+        }
+        header h1{
+            margin: 0;
+            color: white;
+        }
+        .button{
+            height: 30px;
+            width: 100px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        .button:hover{
+            background-color: rgb(0, 114, 214);
+        }
+        main{
+            padding: 20px;
+        }
+        section{
+           height: 90vh;
+           border: 1px solid grey;
+           border-radius: 20px;
+          margin-bottom: 20px;
+          padding: 330px;
+        }
+        .submit{
+            height: 30px;
+            width: 100px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            color: white;
+            background-color: #1296F3;
+        }
+        .submit:hover{
+            
+            background-color: #1a87d5;
+        }
+        .input{
+            border-radius: 40px;
+            border: 1px solid lightgray;
+            height: 25px;
+        }
+        .fixedButton{
+            position: fixed;
+            bottom: 10px;
+            right: 10px;
+            height: 70px;
+            width: 70px;
+            border: none;
+            border-radius: 50%;
+            cursor: white;
+            background-color: #1296F3;
+        }
+        footer{
+            height: 124px;
+            background-color: black;
+            color: lightgray;
+        }
+        .img {
+            width: 1000px;
+        }
+        
+        
+    </style>
+    
+</head>
+<body>
+
+    <header> 
+        <h1>Welcome To My Portfolio</h1>
+    <a href="about"><button class="button">About
+
+    </button></a>
+    <a href="skilla"><button class="button">Skillls
+
+    </button></a>
+    <a href="profile"><button class="button">Profile
+
+    </button></a>
+    <a href="contact"><button class="button">Contact
+        
+    </button></a>
+
+    </header>
+
+    <main>
+       <section id="about"><h1>Pavan Kumar </h1>
+
+    <p>I am a passinator web developer with a focus on front-end technologies</p>
+    <p>I am currently pursuing my B.Tech <em>parul university </em> </p>
+    <p>I am intersted in web development<br>code with pavan</p>
+    <p>You can <strong>Click here</strong> to Checkout what : have learnt in HTML, CSS, JS</p>
+
+
+       </section>
+       <section id="skills">
+    <h1>MY SKILLS</h1>
+    <ol>
+        <li for="python basics">Python Basics</li>
+        <li for="html basics">HTML Basics</li>
+        <li for="css basics">CSS Basics</li>
+        <li for="java script basics">Java Script Basics</li>
+    </ol>
+
+       </section>
+       <section id="projects"> <h1>My Projects</h1>
+
+   <table border="2px" width="100%">
+    <tr>
+        <th>Projects</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>My Portfolio</td>
+        <td>I have built a portfolio website by ussing HTML, CSS, Javascript </td>
+        
+    </tr>
+    <tr>
+        <td>Java Script Simple Calculator</td>
+        <td>I have built a simple calculator</td>
+
+    </tr>
+   </table>
+   <br>
+   <br>
+   <br>
+   <br>
+
+   <img class="img" src="WhatsApp Image 2026-04-06 at 17.49.39.jpeg">
+       </section>
+       <section id="contact"><h1>Contact Me</h1>
+
+   <p>Feel free to get in touch with the using form below</p>
+
+   <forms>
+    <lable for="name">Name:</lable>
+    <input type="text">
+    <br>
+    <label for="email">Email:</label>
+    <input type="email">
+    <br> 
+    <b>Cosse your gender:</b>
+    <input type="radio" id="male" value="male">
+    <label for="male">Male</label>
+     <input type="radio" id="female" value="female">
+    <label for="female">Female</label>
+    <br>
+    <b>Select your Interst:</b>
+    <input type="radio" id="coding" value="coding">
+    <label for="coding">Coding</label>
+     <input type="radio" id="reading" value="reading">
+    <label for="reading">Reading</label>
+    <br>
+    <label for="bio">Bio (use to 200 characters):</label>
+    <input type="text">
+    <br>
+    <button type="submit" class="submit">Submit</button>
+    
+    
+   </forms>
+
+       </section>
+     </main>
+
+    <footer>
+        <button class="fixedButton">TOP</button>
+        <p>@ 2026 My Portfolio</p>
+    </footer>   
+</body>
+</html>
